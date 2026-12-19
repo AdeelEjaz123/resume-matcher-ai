@@ -39,5 +39,5 @@ resume-matcher-ai/
 
 3. **Run the test suite:**
    ```bash
-   pytest -v
+   python -m pytest tests -v
    ```
